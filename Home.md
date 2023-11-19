@@ -2,14 +2,11 @@ Welcome to the belajar-git-2 wiki!
 
 Command line yang sering dipakai
 
-cara buat file baru
-`echo some-text > filename.txt`
+cara buat file baru: `echo some-text > filename.txt`
 
-cara buat folder baru 
-`mkdir namafolder`
+cara buat folder baru: `mkdir namafolder`
 
-mengedit isi file
-`nano filename`
+mengedit isi file: `nano filename`
 
 
 
